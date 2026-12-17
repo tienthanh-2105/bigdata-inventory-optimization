@@ -1,0 +1,29 @@
+{
+  "workers": 3,
+  "factor": 10,
+  "logical_rows": 10371480,
+  "timed_seconds": [
+    5.939343217000044,
+    5.109479061000002,
+    5.402675957999975
+  ],
+  "checksums": [
+    {
+      "groups": 669280,
+      "units": 114028420,
+      "sales": "201328542.270000"
+    },
+    {
+      "groups": 669280,
+      "units": 114028420,
+      "sales": "201328542.270000"
+    },
+    {
+      "groups": 669280,
+      "units": 114028420,
+      "sales": "201328542.270000"
+    }
+  ],
+  "warmup": "one untimed 1x aggregation",
+  "scope": "ETL aggregate only; excludes Spark startup, not RF training; same physical Docker host"
+}

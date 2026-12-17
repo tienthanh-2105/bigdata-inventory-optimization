@@ -1,0 +1,4 @@
+FROM spark:4.0.5-python3
+USER root
+COPY output/wheels/ /tmp/wheels/
+RUN pip install --no-index --find-links=/tmp/wheels numpy==1.26.4 scipy==1.13.1 && python3 -c "import numpy, scipy; assert numpy.ndarray; assert scipy.__version__; print(numpy.__version__, scipy.__version__)" && rm -rf /tmp/wheels

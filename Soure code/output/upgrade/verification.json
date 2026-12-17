@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "ledger_rows": 15600,
+  "policy_trials": 28,
+  "checks": [
+    "mass balance",
+    "same initialization",
+    "delivery timing",
+    "budget/capacity",
+    "partial allocation/MOQ boundaries",
+    "metric reconciliation",
+    "validation-only selection",
+    "same target forecast comparison"
+  ]
+}

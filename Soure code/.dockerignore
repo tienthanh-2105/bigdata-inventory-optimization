@@ -1,0 +1,7 @@
+**
+!Dockerfile.spark
+!Dockerfile.dashboard
+!requirements.dashboard.txt
+!output/
+!output/wheels/
+!output/wheels/*.whl

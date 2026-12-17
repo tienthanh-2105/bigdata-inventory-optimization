@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "trace_rows": 15600,
+  "checks": [
+    "mass balance",
+    "identical initial stock",
+    "one-week delivery timing",
+    "budget",
+    "capacity",
+    "MOQ/integer quantities",
+    "metric reconciliation",
+    "allocation boundary cases"
+  ]
+}

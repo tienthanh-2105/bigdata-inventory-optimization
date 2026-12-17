@@ -1,0 +1,91 @@
+{
+  "status": "passed",
+  "models": [
+    {
+      "Horizon": 1,
+      "Trees": 60,
+      "MaxDepth": 8,
+      "ValidationWAPE": 0.6371210330884141,
+      "Candidates": [
+        [
+          0.649171402201264,
+          40,
+          6
+        ],
+        [
+          0.6371210330884141,
+          60,
+          8
+        ]
+      ]
+    },
+    {
+      "Horizon": 2,
+      "Trees": 60,
+      "MaxDepth": 8,
+      "ValidationWAPE": 0.5172206475933804,
+      "Candidates": [
+        [
+          0.5172206475933804,
+          60,
+          8
+        ]
+      ]
+    },
+    {
+      "Horizon": 3,
+      "Trees": 60,
+      "MaxDepth": 8,
+      "ValidationWAPE": 0.4726510831093008,
+      "Candidates": [
+        [
+          0.4726510831093008,
+          60,
+          8
+        ]
+      ]
+    },
+    {
+      "Horizon": 5,
+      "Trees": 60,
+      "MaxDepth": 8,
+      "ValidationWAPE": 0.4203428200988881,
+      "Candidates": [
+        [
+          0.4203428200988881,
+          60,
+          8
+        ]
+      ]
+    }
+  ],
+  "selection_before": "2011-04-25",
+  "policy_validation_from": "2011-04-25",
+  "test_from": "2011-06-06",
+  "forecast_week": "2011-12-05",
+  "features": [
+    "Lag1",
+    "Lag2",
+    "Lag4",
+    "Lag8",
+    "Lag13",
+    "Lag52",
+    "Mean4",
+    "Std4",
+    "Active4",
+    "Mean8",
+    "Std8",
+    "Active8",
+    "Mean13",
+    "Std13",
+    "Active13",
+    "Month",
+    "WeekOfYear",
+    "SeasonSin",
+    "SeasonCos",
+    "Peak",
+    "HistoricalPrice"
+  ],
+  "test_status": "Retrospective: this test period was already inspected in v1.",
+  "target": "OriginalSales; horizon is cumulative original positive sales, no P99 target mismatch."
+}

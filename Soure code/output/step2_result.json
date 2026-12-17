@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "spark_version": "4.0.5",
+  "spark_master": "spark://spark-master:7077",
+  "application_id": "app-20261215145000-0001",
+  "raw_rows": 1067371,
+  "clean_rows": 1037148,
+  "invalid_clean_rows": 0,
+  "raw_path": "hdfs://namenode:8020/detai6/raw/transactions",
+  "clean_path": "hdfs://namenode:8020/detai6/clean/transactions",
+  "clean_skus": 4907,
+  "partitions": 25,
+  "top_countries": [
+    {
+      "Country": "United Kingdom",
+      "Transactions": 956097
+    },
+    {
+      "Country": "EIRE",
+      "Transactions": 17118
+    },
+    {
+      "Country": "Germany",
+      "Transactions": 16038
+    },
+    {
+      "Country": "France",
+      "Transactions": 13451
+    },
+    {
+      "Country": "Netherlands",
+      "Transactions": 4983
+    }
+  ]
+}

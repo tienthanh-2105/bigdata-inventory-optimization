@@ -1,0 +1,238 @@
+{
+  "status": "passed",
+  "version": "upgrade_v2",
+  "modeled_skus": 300,
+  "weeks": 26,
+  "test_from": "2011-06-06",
+  "test_to": "2011-11-28",
+  "forecast_week": "2011-12-05",
+  "selected_forecast": "theo nhóm / chân trời (v2)",
+  "budget_gbp_per_week": 50000.0,
+  "capacity_units": 110955,
+  "occupied_including_inbound": 75348.0,
+  "simulation": {
+    "baseline": {
+      "fill_rate": 0.7661157585647016,
+      "stockout_rate": 0.22833333333333333,
+      "lost_units": 230909.0,
+      "average_inventory_value_gbp": 69587.3494590461,
+      "purchased_value_gbp": 1030893.8513099991,
+      "groups": [
+        {
+          "Group": "AX",
+          "FillRate": 0.9288194444444444,
+          "Target": 0.98
+        },
+        {
+          "Group": "AY",
+          "FillRate": 0.8190347855426103,
+          "Target": 0.98
+        },
+        {
+          "Group": "AZ",
+          "FillRate": 0.6955532610566167,
+          "Target": 0.95
+        },
+        {
+          "Group": "BX",
+          "FillRate": 0.6536731634182908,
+          "Target": 0.95
+        },
+        {
+          "Group": "BY",
+          "FillRate": 0.7425539370275818,
+          "Target": 0.95
+        },
+        {
+          "Group": "BZ",
+          "FillRate": 0.7730761300373433,
+          "Target": 0.9
+        },
+        {
+          "Group": "CY",
+          "FillRate": 0.7253833736884584,
+          "Target": 0.9
+        },
+        {
+          "Group": "CZ",
+          "FillRate": 0.5499865627519483,
+          "Target": 0.85
+        }
+      ]
+    },
+    "proposed": {
+      "fill_rate": 0.7716613034410739,
+      "stockout_rate": 0.21602564102564104,
+      "lost_units": 225434.0,
+      "average_inventory_value_gbp": 63399.9504092998,
+      "purchased_value_gbp": 1015018.8135576005,
+      "groups": [
+        {
+          "Group": "AX",
+          "FillRate": 0.8636284722222223,
+          "Target": 0.98
+        },
+        {
+          "Group": "AY",
+          "FillRate": 0.8551907560679965,
+          "Target": 0.98
+        },
+        {
+          "Group": "AZ",
+          "FillRate": 0.6811426604715195,
+          "Target": 0.95
+        },
+        {
+          "Group": "BX",
+          "FillRate": 0.6221889055472264,
+          "Target": 0.95
+        },
+        {
+          "Group": "BY",
+          "FillRate": 0.7206787805976873,
+          "Target": 0.95
+        },
+        {
+          "Group": "BZ",
+          "FillRate": 0.7156979541341153,
+          "Target": 0.9
+        },
+        {
+          "Group": "CY",
+          "FillRate": 0.7268630616088243,
+          "Target": 0.9
+        },
+        {
+          "Group": "CZ",
+          "FillRate": 0.5414315148257637,
+          "Target": 0.85
+        }
+      ]
+    }
+  },
+  "plan": {
+    "skus_allocated": 78,
+    "units_allocated": 35607,
+    "cost_gbp": 47175.090495600016
+  },
+  "selected_policy": {
+    "mode": "upgraded",
+    "reviews": [
+      1,
+      1,
+      1
+    ],
+    "scale": 0.5
+  },
+  "validation_reference": {
+    "fill_rate": 0.7998757147653865,
+    "stockout_rate": 0.22333333333333333,
+    "lost_units": 39933.0,
+    "average_inventory_value_gbp": 52886.20240669991,
+    "purchased_value_gbp": 267611.0112876001,
+    "groups": [
+      {
+        "Group": "AX",
+        "FillRate": 0.8143100511073254,
+        "Target": 0.98
+      },
+      {
+        "Group": "AY",
+        "FillRate": 0.8546552410563634,
+        "Target": 0.98
+      },
+      {
+        "Group": "AZ",
+        "FillRate": 0.6850119972038013,
+        "Target": 0.95
+      },
+      {
+        "Group": "BX",
+        "FillRate": 0.852760736196319,
+        "Target": 0.95
+      },
+      {
+        "Group": "BY",
+        "FillRate": 0.7856850157082366,
+        "Target": 0.95
+      },
+      {
+        "Group": "BZ",
+        "FillRate": 0.8341040462427746,
+        "Target": 0.9
+      },
+      {
+        "Group": "CY",
+        "FillRate": 0.8689070541931577,
+        "Target": 0.9
+      },
+      {
+        "Group": "CZ",
+        "FillRate": 0.732519422863485,
+        "Target": 0.85
+      }
+    ]
+  },
+  "validation_selected": {
+    "fill_rate": 0.8054485043174084,
+    "stockout_rate": 0.21166666666666667,
+    "lost_units": 38821.0,
+    "average_inventory_value_gbp": 50131.57416950009,
+    "purchased_value_gbp": 261019.89190979992,
+    "groups": [
+      {
+        "Group": "AX",
+        "FillRate": 0.7952299829642249,
+        "Target": 0.98
+      },
+      {
+        "Group": "AY",
+        "FillRate": 0.8775854550969724,
+        "Target": 0.98
+      },
+      {
+        "Group": "AZ",
+        "FillRate": 0.6776814222826806,
+        "Target": 0.95
+      },
+      {
+        "Group": "BX",
+        "FillRate": 0.7607361963190185,
+        "Target": 0.95
+      },
+      {
+        "Group": "BY",
+        "FillRate": 0.7774894140144789,
+        "Target": 0.95
+      },
+      {
+        "Group": "BZ",
+        "FillRate": 0.8066795118818241,
+        "Target": 0.9
+      },
+      {
+        "Group": "CY",
+        "FillRate": 0.8032092037541629,
+        "Target": 0.9
+      },
+      {
+        "Group": "CZ",
+        "FillRate": 0.713873473917869,
+        "Target": 0.85
+      }
+    ]
+  },
+  "selection_rule": "Min inventory among validation policies with fill rate >= baseline, including baseline fallback.",
+  "assumptions": [
+    "Kịch bản giả lập cho 300 SKU, dùng lượng bán gốc làm đại diện nhu cầu; không biết nhu cầu mất do kho thực tế hết hàng.",
+    "Dự báo được chọn theo nhóm ABC–XYZ và chân trời 1/2/3/5 tuần, so sánh MA4, MA8, mùa vụ 52 tuần và Random Forest dự báo cộng dồn trực tiếp.",
+    "Chỉ dùng dữ liệu trước 07/03/2011 để huấn luyện. Phần validation trước 25/04/2011 chọn dự báo và hiệu chỉnh sai số theo lượng bán gốc.",
+    "Giai đoạn 25/04–30/05/2011 chọn chu kỳ nhập và hệ số dự trữ: ưu tiên tỷ lệ đáp ứng không thấp hơn cơ sở, sau đó giảm tồn bình quân; có phương án giữ chính sách cơ sở nếu chưa cải thiện.",
+    "Kỳ kiểm định 06/06–28/11/2011 đã được xem ở bản trước. Kết quả lần này là đánh giá lại hồi cứu, chưa phải kiểm chứng trên dữ liệu mới chưa từng xem.",
+    "Hai chính sách có cùng tồn đầu kỳ, ngân sách và sức chứa; hàng đặt trước bán tuần t về trước bán tuần t+1. Nhu cầu không phục vụ được tính là mất bán.",
+    "Chính sách nâng cấp cho nhập một phần theo thứ tự ưu tiên khi thiếu nguồn lực, tuân thủ MOQ; dự trữ dùng sai số cộng dồn đúng chân trời và đúng lượng bán gốc.",
+    "Dự báo cộng dồn được điều chỉnh không giảm khi chân trời tăng. Phương pháp trung bình trượt dự báo nhiều bước theo cách đệ quy; không mặc định nhân một dự báo tuần cho mọi chân trời.",
+    "Mức phục vụ theo ABC–XYZ là mục tiêu đối chiếu, không được bảo đảm khi nguồn lực thiếu. Phép so sánh thay đổi cả dự báo và chính sách, không tách riêng tác động từng thành phần.",
+    "Đây là kịch bản lịch sử năm 2011, không phải tồn kho hoặc dự báo hiện tại. Country là quốc gia khách hàng, không phải kho."
+  ]
+}

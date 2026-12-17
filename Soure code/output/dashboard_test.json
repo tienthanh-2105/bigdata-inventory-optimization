@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "checks": [
+    "four tabs render",
+    "budget zero clears allocations",
+    "restore budget restores orders",
+    "unmatched SKU",
+    "empty groups"
+  ],
+  "test_elapsed_seconds": 4.0
+}

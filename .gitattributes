@@ -1,0 +1,2 @@
+du_lieu_de_tai_6/*.csv filter=lfs diff=lfs merge=lfs -text
+Soure[[:space:]]code/output/wheels/*.whl filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "raw_rows": 1067371,
+  "clean_rows": 1037148,
+  "new_application_id": "app-20261215145250-0002",
+  "description": "Data read successfully after restarting NameNode and DataNodes."
+}

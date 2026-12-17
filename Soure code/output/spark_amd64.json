@@ -1,0 +1,76 @@
+{
+	"schemaVersion": 2,
+	"mediaType": "application/vnd.oci.image.manifest.v1+json",
+	"config": {
+		"mediaType": "application/vnd.oci.image.config.v1+json",
+		"digest": "sha256:5fb4288fb7e534ecf14512ede0a1c8a55033fc0d38496fcce47a44b81e8fe563",
+		"size": 10636
+	},
+	"layers": [
+		{
+			"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+			"digest": "sha256:ba082564e6605eeb2e1abc91a762985d2e8afea393433de08e798c1eee36d028",
+			"size": 30069815
+		},
+		{
+			"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+			"digest": "sha256:95cc6750fe1c056a48a95b63ce68ae15f5f45af0fa613e3a2f00d52a5b638cbe",
+			"size": 20682044
+		},
+		{
+			"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+			"digest": "sha256:e0f2535a994175659ac08fdf79ee375b5715396a714d6ee1dd26ad9d45cf8330",
+			"size": 146120436
+		},
+		{
+			"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+			"digest": "sha256:11947ee4c8b48f35955ac63cedf77fe1c44f37ab1d96b1948e308e75c52e175a",
+			"size": 158
+		},
+		{
+			"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+			"digest": "sha256:10bf86cf9a4c39463bb5c89fe66022c7ed5f60a6fa7c8a71389df58c2434449d",
+			"size": 2464
+		},
+		{
+			"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+			"digest": "sha256:c326a69ab1c043176d2c4268804acfe876a6bb5a0175135acb327e8c91b3da5a",
+			"size": 1423
+		},
+		{
+			"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+			"digest": "sha256:b9559fc4bf37adc65f4567e1e9288aa29cc7f1328dcf22192a91f12acdf52523",
+			"size": 22719765
+		},
+		{
+			"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+			"digest": "sha256:1ab5bee8374bb42d8064c5b0a69fb9e1c65dd60cdb09fca0b829c993a3fe3ba3",
+			"size": 441776245
+		},
+		{
+			"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+			"digest": "sha256:e98b092da2c6812d527a282114245c1c216ffe7695b4e1bd9e06aee33c7ed028",
+			"size": 2204
+		},
+		{
+			"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+			"digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+			"size": 32
+		},
+		{
+			"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+			"digest": "sha256:155d642259891912abd96b6e795e2c2fe7b2bd55250678b8edfc129451465507",
+			"size": 114023366
+		}
+	],
+	"annotations": {
+		"com.docker.official-images.bashbrew.arch": "amd64",
+		"org.opencontainers.image.base.digest": "sha256:d2a70f3881979aeda96b7470f825d459e0e804662c276c972cfbdfad07255ca1",
+		"org.opencontainers.image.base.name": "spark:4.0.5-scala2.13-java17-ubuntu",
+		"org.opencontainers.image.created": "2026-11-30T20:22:45Z",
+		"org.opencontainers.image.revision": "4c104111192b8410433ae2b8f601d417c56d628d",
+		"org.opencontainers.image.source": "https://github.com/apache/spark-docker.git#4c104111192b8410433ae2b8f601d417c56d628d:4.0.5/scala2.13-java17-python3-ubuntu",
+		"org.opencontainers.image.url": "https://hub.docker.com/_/spark",
+		"org.opencontainers.image.version": "4.0.5-scala2.13-java17-python3-ubuntu"
+	}
+}

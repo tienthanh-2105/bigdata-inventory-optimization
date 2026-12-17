@@ -1,0 +1,119 @@
+name: detai6
+
+x-hadoop-env: &hadoop-env
+  CORE-SITE.XML_fs.defaultFS: hdfs://namenode:8020
+  HDFS-SITE.XML_dfs.namenode.rpc-address: namenode:8020
+  HDFS-SITE.XML_dfs.namenode.name.dir: file:///data/name
+  HDFS-SITE.XML_dfs.datanode.data.dir: file:///data/blocks
+  HDFS-SITE.XML_dfs.replication: "2"
+  HDFS-SITE.XML_dfs.blocksize: "16777216"
+  HDFS-SITE.XML_dfs.permissions.enabled: "false"
+  HADOOP_HEAPSIZE_MAX: "512"
+
+x-spark: &spark
+  image: detai6-spark-ml:4.0.5
+  build:
+    context: .
+    dockerfile: Dockerfile.spark
+  user: root
+  entrypoint: []
+  environment:
+    HADOOP_USER_NAME: root
+    SPARK_NO_DAEMONIZE: "true"
+  volumes:
+    - type: bind
+      source: ../du_lieu_de_tai_6
+      target: /input
+      read_only: true
+      bind:
+        create_host_path: false
+    - ./jobs:/app/jobs:ro
+    - ./output:/app/output
+
+services:
+  namenode:
+    image: apache/hadoop:3.4.3
+    user: root
+    hostname: namenode
+    command: [hdfs, namenode]
+    environment:
+      <<: *hadoop-env
+      ENSURE_NAMENODE_DIR: /data/name
+    volumes:
+      - namenode_data:/data
+    ports:
+      - "127.0.0.1:9870:9870"
+    healthcheck:
+      test: [CMD-SHELL, "hdfs dfsadmin -safemode get | grep -q OFF"]
+      interval: 10s
+      timeout: 10s
+      retries: 18
+  datanode1: &datanode
+    image: apache/hadoop:3.4.3
+    user: root
+    hostname: datanode1
+    command: [hdfs, datanode]
+    environment: *hadoop-env
+    depends_on: [namenode]
+    volumes:
+      - datanode1_data:/data
+  datanode2:
+    <<: *datanode
+    hostname: datanode2
+    volumes:
+      - datanode2_data:/data
+  datanode3:
+    <<: *datanode
+    hostname: datanode3
+    volumes:
+      - datanode3_data:/data
+  spark-master:
+    <<: *spark
+    hostname: spark-master
+    command: [/opt/spark/bin/spark-class, org.apache.spark.deploy.master.Master, --host, spark-master]
+    ports:
+      - "127.0.0.1:8080:8080"
+  spark-worker1: &worker
+    <<: *spark
+    hostname: spark-worker1
+    command: [/opt/spark/bin/spark-class, org.apache.spark.deploy.worker.Worker, spark://spark-master:7077, --cores, "1", --memory, 1g]
+    depends_on: [spark-master]
+    ports:
+      - "127.0.0.1:8081:8081"
+  spark-worker2:
+    <<: *worker
+    hostname: spark-worker2
+    ports:
+      - "127.0.0.1:8082:8081"
+  spark-client:
+    <<: *spark
+    hostname: spark-client
+    command: [sleep, infinity]
+    depends_on: [spark-master]
+
+  spark-worker3:
+    <<: *worker
+    hostname: spark-worker3
+    profiles: [benchmark]
+    ports:
+      - "127.0.0.1:8083:8081"
+
+  dashboard:
+    image: detai6-dashboard:1.0
+    build:
+      context: .
+      dockerfile: Dockerfile.dashboard
+    profiles: [dashboard]
+    volumes:
+      - ./dashboard:/app/dashboard:ro
+      - ./jobs:/app/jobs:ro
+      - ./output:/app/output
+      - ../du_lieu_de_tai_6:/input:ro
+    ports:
+      - "127.0.0.1:8501:8501"
+
+volumes:
+  namenode_data:
+  datanode1_data:
+  datanode2_data:
+  datanode3_data:

@@ -1,0 +1,14 @@
+{
+  "ScenarioID": "BASE",
+  "AsOfDate": "2011-06-01",
+  "Warehouse_ID": "Warehouse_01",
+  "BudgetGBPPerReview": 50000,
+  "CapacityUnits": 110955,
+  "LeadTimeDays": 7,
+  "MOQ": 1,
+  "PurchaseCostRatioToHistoricalSellingPrice": 0.6,
+  "InitialStockRule": "ceil(total clean sales in previous 14 days / 2)",
+  "CapacityRule": "max(1000, ceil(sum InitialStock * 1.5))",
+  "IsSimulated": true,
+  "Note": "Editable scenario assumptions. Capacity measured in units, not physical volume. Country is customer country, not warehouse."
+}

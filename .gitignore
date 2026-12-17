@@ -1,0 +1,23 @@
+# Báo cáo Word và slide nhóm không cần thiết để dựng hệ thống
+/BaoCao_Nhom3_Detai6*.docx
+/Nhom3_Detai6*.pptx
+
+# Log/container diagnostics do mỗi máy tự sinh
+/Soure code/output/*.log
+/Soure code/output/containers.txt
+/Soure code/output/*fsck*.txt
+/Soure code/output/*report*.txt
+/Soure code/output/*manifest*.json
+/Soure code/output/*status*.json
+
+# Python và hệ điều hành
+**/__pycache__/
+*.py[cod]
+**/.DS_Store
+**/Thumbs.db
+**/*.duckdb.wal
+
+# Bí mật hoặc biến môi trường cục bộ
+**/.env
+**/.env.*
+**/.streamlit/secrets.toml

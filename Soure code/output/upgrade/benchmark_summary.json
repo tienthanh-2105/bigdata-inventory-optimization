@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "table": [
+    {
+      "Workers": 1,
+      "LogicalRows": 10371480,
+      "MedianSeconds": 8.960291246999986,
+      "Speedup": 1.0,
+      "MinSeconds": 8.129849664999995,
+      "MaxSeconds": 9.000492571999985
+    },
+    {
+      "Workers": 2,
+      "LogicalRows": 10371480,
+      "MedianSeconds": 7.104299903999987,
+      "Speedup": 1.2612490137071786,
+      "MinSeconds": 6.168086638999995,
+      "MaxSeconds": 8.612452926999993
+    },
+    {
+      "Workers": 3,
+      "LogicalRows": 10371480,
+      "MedianSeconds": 5.402675957999975,
+      "Speedup": 1.6584913321947614,
+      "MinSeconds": 5.109479061000002,
+      "MaxSeconds": 5.939343217000044
+    }
+  ],
+  "same_checksums": true,
+  "repeats_per_setting": 3,
+  "limitations": [
+    "Same physical machine, shared CPU/RAM/disk.",
+    "Warm aggregation execution only, Spark startup excluded.",
+    "One experiment ordered 2,1,3 workers; not randomized across independent repetitions.",
+    "10x is synthetic warehouse expansion in memory/query only, not independently observed records or a materialized 10x HDFS dataset.",
+    "No RF training/feature-building benchmark has been run."
+  ]
+}

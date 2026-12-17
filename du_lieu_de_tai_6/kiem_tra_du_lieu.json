@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "raw_rows": 1067371,
+  "clean_rows": 1037148,
+  "rejected_rows": 30223,
+  "winsorized_rows": 6959,
+  "simulated_skus": 4457,
+  "original_excel_unchanged": true
+}

@@ -1,0 +1,79 @@
+{
+  "status": "passed",
+  "application_id": "app-20261215154239-0000",
+  "modeled_skus": 300,
+  "complete_week_start": "2009-12-07",
+  "last_complete_week": "2011-11-28",
+  "forecast_week": "2011-12-05",
+  "train_before": "2011-03-07",
+  "test_from": "2011-06-06",
+  "rows": {
+    "train": 15869,
+    "validation": 3900,
+    "test": 7800
+  },
+  "scores": {
+    "validation": {
+      "baseline": {
+        "wape": 0.5694590125498229,
+        "rmse": 127.94554962901913,
+        "rows": 3900
+      },
+      "random_forest": {
+        "wape": 0.5815354791962429,
+        "rmse": 123.55746275568845,
+        "rows": 3900
+      }
+    },
+    "test": {
+      "baseline": {
+        "wape": 0.5057208082201728,
+        "rmse": 112.48948091847384,
+        "rows": 7800
+      },
+      "random_forest": {
+        "wape": 0.5355933187459977,
+        "rmse": 115.20135181022962,
+        "rows": 7800
+      }
+    },
+    "test_original_sales": {
+      "baseline": {
+        "wape": 0.5539761303542362,
+        "rmse": 166.75713719204697,
+        "rows": 7800
+      },
+      "random_forest": {
+        "wape": 0.5794078747807061,
+        "rmse": 168.54250864298191,
+        "rows": 7800
+      }
+    }
+  },
+  "selected_method": "baseline",
+  "features": [
+    "Lag1",
+    "Lag2",
+    "Lag4",
+    "Mean4",
+    "Std4",
+    "ActiveRatio4",
+    "Mean8",
+    "Std8",
+    "ActiveRatio8",
+    "Month",
+    "WeekOfYear",
+    "PeakSeason",
+    "HistoricalPrice",
+    "ABC",
+    "XYZ"
+  ],
+  "notes": [
+    "Top 300 SKUs selected using training data only, at least 26 active training weeks.",
+    "P99 caps refitted on training QuantityOriginal, preventing future preprocessing leakage.",
+    "Target is capped positive sales, a proxy for demand, not unobserved lost demand.",
+    "Rolling one-week evaluation uses actual previously observed weeks. No random split.",
+    "Final model refit after evaluation. Next-week forecast is historical, not current 2026 demand.",
+    "ABC XYZ thresholds use selected catalog only; inventory segmentation should later cover full catalog."
+  ]
+}

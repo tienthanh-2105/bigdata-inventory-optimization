@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "checks": [
+    "v2 dataset and forecast table",
+    "four tabs render",
+    "v2 forecast labels",
+    "zero budget clears orders",
+    "restore budget",
+    "unmatched SKU",
+    "empty groups"
+  ]
+}

@@ -1,0 +1,7 @@
+FROM detai6-spark-ml:4.0.5
+USER root
+COPY requirements.dashboard.txt /tmp/requirements.dashboard.txt
+RUN pip install --no-cache-dir -r /tmp/requirements.dashboard.txt && python3 -c "import streamlit, plotly, duckdb; assert streamlit.__version__; assert duckdb.connect(':memory:').execute('select 1').fetchone()==(1,)"
+WORKDIR /app
+ENTRYPOINT []
+CMD ["python3", "-m", "streamlit", "run", "/app/dashboard/app.py", "--server.address=0.0.0.0", "--server.port=8501", "--server.headless=true", "--browser.gatherUsageStats=false"]
